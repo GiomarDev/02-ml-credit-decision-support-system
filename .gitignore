@@ -1,0 +1,25 @@
+# Entorno virtual
+venv/
+.env/
+
+# Caché de Python
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Modelos entrenados (opcional)
+*.pkl
+*.joblib
+
+# IDEs / editores
+.vscode/
+.idea/

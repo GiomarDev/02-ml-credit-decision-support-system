@@ -2,10 +2,16 @@ import pandas as pd
 from sklearn.model_selection import train_test_split
 from sklearn.linear_model import LogisticRegression
 from sklearn.metrics import confusion_matrix, accuracy_score, classification_report
+import pandas as pd
+import os
 
-# Load data
 url = "https://github.com/ybifoundation/Dataset/raw/main/Credit%20Default.csv"
+os.makedirs("data", exist_ok=True)
+# Falta cambiar el DF para que utilice el del path /data/:
 df = pd.read_csv(url)
+file_path = "data/credit_default.csv"
+df.to_csv(file_path, index=False)
+print(f"Dataset guardado en: {file_path}")
 
 # Features and target
 X = df.drop("Default", axis=1)
